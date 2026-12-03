@@ -1,0 +1,31 @@
+{
+  "num_task_seeds": 30,
+  "k_runs_per_policy": 4,
+  "total_runs": 360,
+  "accepted_count": 42,
+  "rejected_count": 318,
+  "pass_rate": 0.1167,
+  "mixed_task_seeds": 20,
+  "by_policy": {
+    "random": {
+      "total": 120,
+      "pass": 5,
+      "fail": 115
+    },
+    "greedy": {
+      "total": 120,
+      "pass": 16,
+      "fail": 104
+    },
+    "repair": {
+      "total": 120,
+      "pass": 21,
+      "fail": 99
+    }
+  },
+  "failure_reason_counts": {
+    "trung_phong_slot": 250,
+    "sai_thu_tu_precedence": 530,
+    "vuot_gioi_han_phong": 65
+  }
+}
